@@ -33,8 +33,17 @@ function Id-Val($html, $idPrefix) {
     return 0
 }
 
+# 统一用北京时间（GitHub 的机器在 UTC 时区，直接取当地时间会差 8 小时）
+function Get-BeijingTime {
+    $utc = [DateTime]::UtcNow
+    foreach ($id in @("China Standard Time", "Asia/Shanghai")) {
+        try { return [TimeZoneInfo]::ConvertTimeFromUtc($utc, [TimeZoneInfo]::FindSystemTimeZoneById($id)) } catch { }
+    }
+    return $utc.AddHours(8)
+}
+
 $result = [ordered]@{
-    updated = (Get-Date).ToString("yyyy-MM-dd HH:mm:ss")
+    updated = (Get-BeijingTime).ToString("yyyy-MM-dd HH:mm:ss")
     source  = ""
     buy     = 0
     low     = 0
