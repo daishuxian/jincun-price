@@ -1,9 +1,9 @@
 {
-  "versionCode": 52,
-  "versionName": "2.18.2",
+  "versionCode": 54,
+  "versionName": "2.18.4",
   "url": "jincun.apk",
-  "size": 164721,
-  "sha256": "f05e3ec1ad71d9e1e7543c4e272f6c44acfeab3a9e190b93b8f0d5f358ee199a",
-  "note": "本地页：运行中挪到标题旁括号，右上角改为刷新按钮（手动抓最新价）",
-  "releasedAt": "2026-12-11 18:53"
+  "size": 168817,
+  "sha256": "b2254318156efb2fb6fb48ae1f476cff848c63b58c110595f7cfa6ae5fd124e2",
+  "note": "主题扩到8套（曜金/夜樱/冰川/霓虹/落日/蜜桃/午夜/石墨）带渐变底；底部导航条跟主题同色；提醒开关跟主题上色",
+  "releasedAt": "2026-12-11 23:04"
 }
