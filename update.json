@@ -1,9 +1,9 @@
 {
-  "versionCode": 49,
-  "versionName": "2.17.0",
+  "versionCode": 52,
+  "versionName": "2.18.2",
   "url": "jincun.apk",
-  "size": 160625,
-  "sha256": "a1afab3a010758e040c3c7816762cd524cd4f56614c2a884af911013e4df0b58",
-  "note": "v2.17.0 个性化改版：六套年轻配色（曜金/樱粉/薄荷/青柠/蜜桃/石墨）、色卡重做、云端连接状态挪到标题旁、最高价绿最低价红、设置与个性化拆成两页",
-  "releasedAt": "2026-12-11 18:12"
+  "size": 164721,
+  "sha256": "f05e3ec1ad71d9e1e7543c4e272f6c44acfeab3a9e190b93b8f0d5f358ee199a",
+  "note": "本地页：运行中挪到标题旁括号，右上角改为刷新按钮（手动抓最新价）",
+  "releasedAt": "2026-12-11 18:53"
 }
