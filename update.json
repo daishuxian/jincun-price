@@ -1,0 +1,9 @@
+{
+  "versionCode": 45,
+  "versionName": "2.15.3",
+  "url": "jincun.apk",
+  "size": 152433,
+  "sha256": "4e1a0f756477387d8423278ff5b3da295f2999ac028e17c28cdafcb4b7be1fad",
+  "note": "新增远程更新：设置页可以直接检查并安装新版；保留提醒和持仓。",
+  "releasedAt": "2026-12-11 15:50"
+}
